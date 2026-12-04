@@ -10,6 +10,7 @@ import {
   Mosaic
 } from 'videotex-ui';
 import 'videotex-ui/styles.css';
+import reactLogo from './assets/react.svg';
 
 // static page. The background of the app
 const page = new PageBuilder()
@@ -46,6 +47,12 @@ function App() {
             autoFocus
           />
       </Screen>
+      <div className="d-flex flex-col gap-2">
+        <Mosaic src="/favicon.svg" cols={32} dither alt="A cat" />
+        <Mosaic src={reactLogo} cols={32} dither alt="React logo" onError={(e) => console.error(e)} />
+      </div>
+      
+
       {debug && 
         <FunctionKeys 
           shortcuts
