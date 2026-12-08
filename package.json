@@ -15,7 +15,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tailwindcss": "^4.3.5",
-    "videotex-ui": "^0.1.0"
+    "videotex-ui": "^0.2.1"
   },
   "devDependencies": {
     "@babel/core": "^7.29.13",
