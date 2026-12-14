@@ -24,12 +24,13 @@ const page = new PageBuilder()
 function InternetIsDead() {
   return (
     <Screen
-        page={page}
-        crt
-        blink
-        aria-label="Home2"
-      >
-      <Title row={3} col={11} bg="green" fg="black">WELCOME</Title>*/}
+      page={page}
+      crt
+      blink
+      baud={100}
+      aria-label="Home2"
+    >
+      <Title row={3} col={11} bg="green" fg="black">WELCOME</Title>
     </Screen>
   );  
 }
