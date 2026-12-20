@@ -17,8 +17,8 @@ import {
 
 const page = new PageBuilder()
   .moveTo(1, 0)
-  .print(Array.from({length:20}, () => "x").join(""))
-  .print("Internet is dead :)")
+  .print(Array.from({length: (40*25 - 60) }, () => "x").join(""))
+  .print(" Internet is dead :(")
   .build();
 
 function InternetIsDead() {
@@ -27,10 +27,10 @@ function InternetIsDead() {
       page={page}
       crt
       blink
-      baud={100}
+      baud={3000}
       aria-label="Home2"
     >
-      <Title row={3} col={11} bg="green" fg="black">WELCOME</Title>
+      <Title row={3} col={13} bg="green" fg="black">WELCOME</Title>
     </Screen>
   );  
 }
